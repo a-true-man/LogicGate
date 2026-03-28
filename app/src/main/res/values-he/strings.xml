@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Application -->
+    <string name="app_name">LogicGate</string>
+
+    <!-- Language (display names for logs and UI) -->
+    <string name="language_name_english">English</string>
+    <string name="language_name_hebrew">Hebrew</string>
+
+    <!-- Main screen (process list) -->
+    <string name="main_title">Processes</string>
+    <string name="content_description_blockly_editor">Visual block editor for your automations</string>
+    <string name="content_description_process_list">Saved automation processes</string>
+    <string name="process_list_empty">No processes yet. Tap + to create one.</string>
+    <string name="process_new_fab">New process</string>
+    <string name="process_new_dialog_title">New process</string>
+    <string name="process_name_required">Please enter a name.</string>
+    <string name="process_edit">Edit</string>
+    <string name="process_delete">Delete</string>
+    <string name="process_play">Play</string>
+    <string name="process_stop">Stop</string>
+    <string name="process_delete_confirm_title">Delete process?</string>
+    <string name="process_delete_confirm_message">Delete \"%1$s\"? This cannot be undone.</string>
+    <string name="process_run_needs_notifications">Allow notifications so the engine can run in the foreground.</string>
+    <string name="main_battery_required_title">Allow battery use</string>
+    <string name="main_battery_required_message">LogicGate must be exempt from Android battery restrictions or automations will pause or stop after the screen turns off (OEM “battery savers”). Tap below to open the system dialog and allow unrestricted use for this app. You can also open full battery settings if needed.</string>
+    <string name="main_battery_request_exemption">Request unrestricted battery</string>
+
+    <!-- Editor -->
+    <string name="editor_save">Save</string>
+    <string name="editor_save_blocks">Save blocks</string>
+    <string name="editor_saved_toast">Blocks saved on this device.</string>
+    <string name="editor_leave_title">Leave editor?</string>
+    <string name="editor_leave_message">Changes are not saved automatically. Save your blocks before leaving, or exit without saving.</string>
+    <string name="editor_leave_save">Save &amp; exit</string>
+    <string name="editor_leave_discard">Exit without saving</string>
+    <string name="editor_leave_cancel">Keep editing</string>
+    <string name="editor_process_missing">That process no longer exists.</string>
+    <string name="editor_not_ready">Editor is still loading.</string>
+    <string name="editor_save_failed">Could not save to the database.</string>
+    <string name="editor_save_parse_error">Could not read blocks from the editor.</string>
+
+    <!-- Toolbar overflow menu -->
+    <string name="menu_settings">Settings</string>
+    <string name="menu_logs">Engine log</string>
+    <string name="menu_start_engine">Keep engine running</string>
+
+    <!-- Settings screen -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_language_section">Language</string>
+    <string name="settings_app_language_title">App interface</string>
+    <string name="settings_app_language_hint">Menus, settings, and other native screens follow this language (Hebrew uses right-to-left).</string>
+    <string name="settings_app_language_hebrew">Hebrew app language</string>
+    <string name="settings_block_language_title">Block editor</string>
+    <string name="settings_block_language_hint">Blockly block labels and the editor page direction.</string>
+    <string name="settings_block_language_hebrew">Hebrew block language</string>
+    <string name="settings_diagnostics_section">Quick checks</string>
+    <string name="settings_test_notification">Test notification</string>
+    <string name="settings_test_log">Test engine log</string>
+    <string name="settings_test_notification_body">Test message from Settings</string>
+    <string name="settings_test_log_message">Test log line from Settings</string>
+    <string name="settings_battery_section">Battery</string>
+    <string name="settings_battery_explain">LogicGate sometimes works in the background to catch your triggers. If the phone limits the app, rules may pause. Letting the app use battery freely usually keeps things steady — you can always change this later in system settings. On Android 12+, also allow “Display over other apps” for this app if the engine still stalls when the screen is off (reduces WebView throttling).</string>
+    <string name="settings_battery_status_allowed">All good: the phone isn’t restricting this app for battery.</string>
+    <string name="settings_battery_status_restricted">Heads-up: the phone may slow or stop this app in the background.</string>
+    <string name="settings_battery_request_dialog">Ask to ignore battery limits</string>
+    <string name="settings_battery_open_settings">Open battery settings</string>
+
+    <string name="settings_oem_section">Device &amp; manufacturer</string>
+    <string name="settings_oem_explain">Many phones add extra limits on background apps. The guide lists steps per brand. On Android 12+, you can open exact-alarm settings if you use time-based automation later. Shortcuts below only work on some Samsung / Xiaomi builds.</string>
+    <string name="settings_oem_dontkillmyapp">Don\'t Kill My App (guide)</string>
+    <string name="settings_oem_exact_alarm">Exact alarm permission (this app)</string>
+    <string name="settings_oem_app_details">App details (system)</string>
+    <string name="settings_oem_samsung_try">Try Samsung battery / Device care</string>
+    <string name="settings_oem_xiaomi_try">Try Xiaomi / MIUI autostart or battery</string>
+    <string name="settings_oem_intent_failed">Could not open that screen.</string>
+    <string name="settings_oem_not_supported">No matching screen on this device.</string>
+
+    <!-- Engine log viewer -->
+    <string name="log_title">Engine log</string>
+    <string name="log_empty">Nothing here yet. Use the app or start the engine to see entries.</string>
+    <string name="log_tools_sample_line" translatable="false">Sample log line</string>
+
+    <!-- Notification channels (system UI) -->
+    <string name="notification_channel_actions_name">Automation actions</string>
+    <string name="notification_channel_actions_description">Short alerts when a flow runs an action.</string>
+    <string name="notification_channel_execution_name">Automation engine</string>
+    <string name="notification_channel_execution_description">Keeps the engine alive while you use other apps.</string>
+
+    <!-- Foreground service notification -->
+    <string name="execution_notification_title">LogicGate engine is on</string>
+    <string name="execution_notification_text">Running saved automations. Tap to open processes.</string>
+    <string name="execution_notification_stop">Stop</string>
+    <string name="execution_notification_waiting_title">LogicGate — unlock to run</string>
+    <string name="execution_notification_waiting_text">Automations resume after you unlock this device (credential storage).</string>
+
+    <!-- Tags shown in the on-device engine log (prefix before the message) -->
+    <string name="log_tag_main">Main</string>
+    <string name="log_tag_settings">Settings</string>
+    <string name="log_tag_execution">Engine</string>
+    <string name="log_tag_bridge">Bridge</string>
+    <string name="log_tag_trigger">Triggers</string>
+    <string name="log_tag_action">Actions</string>
+    <string name="log_tag_editor">Editor</string>
+
+    <!-- Engine log lines: MainActivity -->
+    <string name="log_main_engine_started_after_notifications">Background engine started — notifications allowed.</string>
+    <string name="log_main_engine_notification_permission_denied">Notifications denied — engine did not start.</string>
+    <string name="log_main_engine_start_requested">Background engine start requested.</string>
+
+    <!-- Engine log lines: Settings -->
+    <string name="log_settings_app_language_changed">App language saved: %1$s</string>
+    <string name="log_settings_block_language_changed">Block language saved: %1$s</string>
+
+    <!-- Engine log lines: ExecutionService -->
+    <string name="log_execution_stop_requested">Stop requested.</string>
+    <string name="log_execution_session_started">Foreground engine session started.</string>
+    <string name="log_execution_script_batch_failed">Script batch eval issue: %1$s</string>
+
+    <!-- Engine log lines: power / SMS / time triggers -->
+    <string name="log_trigger_charger_connected">Charger connected — trigger fired.</string>
+    <string name="log_trigger_charger_disconnected">Charger disconnected.</string>
+    <string name="log_trigger_wifi_connected">Wi‑Fi connected — trigger fired.</string>
+    <string name="log_trigger_sms_preview">SMS received (preview): %1$s</string>
+    <string name="log_trigger_time_pending">Time trigger not set up yet (alarm not wired). Value: %1$s</string>
+    <string name="log_trigger_time_fired">Time reached — trigger for process %1$d.</string>
+    <string name="log_time_alarm_scheduled">Time alarm scheduled: process %1$d at %2$02d:%3$02d (local, repeat daily=%4$s).</string>
+    <string name="log_time_alarm_schedule_failed">Could not schedule time alarm: %1$s</string>
+
+    <!-- Engine log lines: BlocklyBridge -->
+    <string name="log_bridge_editor_log_rejected">Editor log rejected: %1$s</string>
+    <string name="log_bridge_trigger_charger_noted">Charger trigger noted: %1$s</string>
+    <string name="log_bridge_trigger_time_noted">Time trigger noted: %1$s</string>
+    <string name="log_bridge_trigger_sms_noted">SMS trigger noted: %1$s</string>
+    <string name="log_action_notification_shown">Notification shown: %1$s</string>
+    <string name="log_action_notification_blocked">Notification blocked by the system.</string>
+    <string name="log_action_play_sound_requested">Play sound requested.</string>
+    <string name="log_action_play_sound_failed">Play sound failed.</string>
+    <string name="log_action_brightness_set">Brightness set to %1$d</string>
+    <string name="log_action_brightness_write_settings_missing">Changing brightness needs extra permission — skipped.</string>
+    <string name="log_action_brightness_failed">Brightness change failed.</string>
+    <string name="log_action_http_get_failed">HTTP GET failed.</string>
+    <string name="log_logicgate_show_notification_ok">Blockly: show notification requested.</string>
+    <string name="log_logicgate_vibrate_ok">Blockly: vibrate %1$d ms</string>
+    <string name="log_logicgate_vibrate_failed">Blockly: vibrate failed.</string>
+    <string name="log_logicgate_show_toast_ok">Blockly: show toast requested.</string>
+    <string name="log_logicgate_flashlight_no_hardware">Blockly: no camera flash — flashlight skipped.</string>
+    <string name="log_logicgate_flashlight_on">Blockly: flashlight on.</string>
+    <string name="log_logicgate_flashlight_off">Blockly: flashlight off.</string>
+    <string name="log_logicgate_flashlight_failed">Blockly: flashlight failed.</string>
+    <string name="log_logicgate_media_volume_ok">Blockly: media volume set to %1$d%%.</string>
+    <string name="log_logicgate_media_volume_failed">Blockly: media volume failed.</string>
+</resources>

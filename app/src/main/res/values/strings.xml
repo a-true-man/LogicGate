@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="app_name">LogicGate</string>
+
+<string name="language_name_english">אנגלית</string>
+<string name="language_name_hebrew">עברית</string>
+
+<string name="main_title">תהליכים</string>
+<string name="content_description_blockly_editor">עורך בלוקים לאוטומציות שלך</string>
+<string name="content_description_process_list">תהליכי אוטומציה שמורים</string>
+<string name="process_list_empty">עדיין אין תהליכים. הקישו על + כדי ליצור.</string>
+<string name="process_new_fab">תהליך חדש</string>
+<string name="process_new_dialog_title">תהליך חדש</string>
+<string name="process_name_required">נא להזין שם.</string>
+<string name="process_edit">עריכה</string>
+<string name="process_delete">מחיקה</string>
+<string name="process_play">הפעלה</string>
+<string name="process_stop">עצירה</string>
+<string name="process_delete_confirm_title">למחוק את התהליך?</string>
+<string name="process_delete_confirm_message">למחוק את \"%1$s\"? לא ניתן לבטל.</string>
+<string name="process_run_needs_notifications">כדי שהמנוע ירוץ בחזית צריך לאשר התראות.</string>
+<string name="main_battery_required_title">שימוש בסוללה</string>
+<string name="main_battery_required_message">כדי שהאוטומציות לא ייעצרו אחרי כיבוי המסך (חוסכי סוללה של היצרן), צריך לפטור את LogicGate מהגבלות הסוללה של אנדרואיד. הקישו למטה כדי לפתוח את דו־שיח המערכת ולאשר שימוש חופשי. אפשר גם לפתוח את כל הגדרות הסוללה.</string>
+<string name="main_battery_request_exemption">לבקש שימוש חופשי בסוללה</string>
+
+<string name="editor_save">שמירה</string>
+<string name="editor_save_blocks">שמור בלוקים</string>
+<string name="editor_saved_toast">הבלוקים נשמרו במכשיר.</string>
+<string name="editor_leave_title">לצאת מהעורך?</string>
+<string name="editor_leave_message">השינויים לא נשמרים לבד. אפשר לשמור את הבלוקים לפני היציאה, או לצאת בלי לשמור.</string>
+<string name="editor_leave_save">שמור וצא</string>
+<string name="editor_leave_discard">צא בלי שמירה</string>
+<string name="editor_leave_cancel">המשך לערוך</string>
+<string name="editor_process_missing">התהליך הזה כבר לא קיים.</string>
+<string name="editor_not_ready">העורך עדיין נטען.</string>
+<string name="editor_save_failed">לא הצלחנו לשמור במסד הנתונים.</string>
+<string name="editor_save_parse_error">לא הצלחנו לקרוא את הבלוקים מהעורך.</string>
+
+<string name="menu_settings">הגדרות</string>
+<string name="menu_logs">יומן מנוע</string>
+<string name="menu_start_engine">להשאיר את המנוע דולק</string>
+
+<string name="settings_title">הגדרות</string>
+<string name="settings_language_section">שפה</string>
+<string name="settings_app_language_title">ממשק האפליקציה</string>
+<string name="settings_app_language_hint">תפריטים, הגדרות ומסכים מערכתיים — בעברית הממשק ימין־לשמאל.</string>
+<string name="settings_app_language_hebrew">שפת האפליקציה בעברית</string>
+<string name="settings_block_language_title">עורך הבלוקים</string>
+<string name="settings_block_language_hint">כיתוב הבלוקים ב־Blockly וכיוון עמוד העורך.</string>
+<string name="settings_block_language_hebrew">שפת הבלוקים בעברית</string>
+<string name="settings_diagnostics_section">בדיקות מהירות</string>
+<string name="settings_test_notification">בואו נבדוק התראה</string>
+<string name="settings_test_log">בואו נבדוק את היומן</string>
+<string name="settings_test_notification_body">זו הודעת בדיקה מההגדרות</string>
+<string name="settings_test_log_message">שורת בדיקה ביומן — מההגדרות</string>
+<string name="settings_battery_section">סוללה</string>
+<string name="settings_battery_explain">לפעמים האפליקציה צריכה לרוץ קצת ברקע כדי לתפוס טריגרים. אם הטלפון מגביל אותה, החוקים עלולים להתעכב או להיעצר. כשמאפשרים שימוש חופשי בסוללה זה בדרך־כלל יציב יותר — ותמיד אפשר לחזור ולשנות את זה בהגדרות המכשיר. מ־Android 12 ומעלה, אם המנוע נתקע כשהמסך כבוי, אפשר גם לאשר „הצגה מעל אפליקציות אחרות” עבור האפליקציה (מפחית האטה של WebView).</string>
+<string name="settings_battery_status_allowed">סבבה: הטלפון לא מגביל את האפליקציה בגלל סוללה.</string>
+<string name="settings_battery_status_restricted">שימו לב: הטלפון עלול להאט או לעצור את האפליקציה ברקע.</string>
+<string name="settings_battery_request_dialog">לבקש לא להגביל בסוללה</string>
+<string name="settings_battery_open_settings">לפתוח הגדרות סוללה</string>
+
+<string name="settings_oem_section">מכשיר ויצרן</string>
+<string name="settings_oem_explain">הרבה טלפונים מוסיפים הגבלות נוספות על אפליקציות ברקע. במדריך Don\'t Kill My App יש צעדים לפי דגם. מ־Android 12 אפשר לפתוח את הגדרות „פעמון מדויק” לשימוש עתידי בטריגרי זמן. הקיצורים למטה עובדים רק בחלק מגרסאות Samsung / Xiaomi.</string>
+<string name="settings_oem_dontkillmyapp">Don\'t Kill My App (מדריך)</string>
+<string name="settings_oem_exact_alarm">הרשאת פעמון מדויק (לאפליקציה)</string>
+<string name="settings_oem_app_details">פרטי האפליקציה (מערכת)</string>
+<string name="settings_oem_samsung_try">לנסות Samsung / טיפול במכשיר</string>
+<string name="settings_oem_xiaomi_try">לנסות Xiaomi / MIUI (הפעלה אוטומטית או סוללה)</string>
+<string name="settings_oem_intent_failed">לא הצלחנו לפתוח את המסך.</string>
+<string name="settings_oem_not_supported">אין מסך מתאים במכשיר הזה.</string>
+
+<string name="log_title">יומן מנוע</string>
+<string name="log_empty">עדיין אין כאן כלום. תנו לאפליקציה לרוץ או הפעילו את המנוע כדי לראות רשומות.</string>
+
+<string name="notification_channel_actions_name">פעולות אוטומציה</string>
+<string name="notification_channel_actions_description">התראות קצרות כשזרימה מריצה משהו.</string>
+<string name="notification_channel_execution_name">מנוע אוטומציה</string>
+<string name="notification_channel_execution_description">שומר על המנוע בזמן שאתם באפליקציות אחרות.</string>
+
+<string name="execution_notification_title">מנוע LogicGate פועל</string>
+<string name="execution_notification_text">מריצים אוטומציות שמורות. הקישו לפתיחת התהליכים.</string>
+<string name="execution_notification_stop">עצור</string>
+<string name="execution_notification_waiting_title">LogicGate — נא לבטל נעילה</string>
+<string name="execution_notification_waiting_text">האוטומציות ימשיכו אחרי שתבטלו את נעילת המכשיר (אחסון מוצפן).</string>
+
+<string name="log_tag_main">ראשי</string>
+<string name="log_tag_settings">הגדרות</string>
+<string name="log_tag_execution">מנוע</string>
+<string name="log_tag_bridge">גשר</string>
+<string name="log_tag_trigger">טריגרים</string>
+<string name="log_tag_action">פעולות</string>
+<string name="log_tag_editor">עורך</string>
+
+<string name="log_main_engine_started_after_notifications">המנוע ברקע עלה — אישרתם התראות.</string>
+<string name="log_main_engine_notification_permission_denied">בלי אישור להתראות המנוע לא התחיל.</string>
+<string name="log_main_engine_start_requested">ביקשו להפעיל את המנוע ברקע.</string>
+
+<string name="log_settings_app_language_changed">שפת האפליקציה נשמרה: %1$s</string>
+<string name="log_settings_block_language_changed">שפת הבלוקים נשמרה: %1$s</string>
+
+<string name="log_execution_stop_requested">ביקשו לעצור את המנוע.</string>
+<string name="log_execution_session_started">המנוע רץ בחזית (foreground).</string>
+<string name="log_execution_script_batch_failed">בעיה בהרצת קבוצת הסקריפטים: %1$s</string>
+
+<string name="log_trigger_charger_connected">המטען הוזן — הטריגר נורה.</string>
+<string name="log_trigger_charger_disconnected">המטען הוצא.</string>
+<string name="log_trigger_wifi_connected">ה־Wi‑Fi התחבר — הטריגר נורה.</string>
+<string name="log_trigger_sms_preview">הגיע SMS (תצוגה מקדימה): %1$s</string>
+<string name="log_trigger_time_pending">טריגר לפי שעה עדיין לא מחובר (אין עדיין שעון מעורר באפליקציה). הערך: %1$s</string>
+<string name="log_trigger_time_fired">הגיע הזמן — טריגר לתהליך %1$d.</string>
+<string name="log_time_alarm_scheduled">נקבעה התראת זמן: תהליך %1$d בשעה %2$02d:%3$02d (מקומי, חזרה יומית=%4$s).</string>
+<string name="log_time_alarm_schedule_failed">לא הצלחנו לקבוע התראת זמן: %1$s</string>
+
+<string name="log_bridge_editor_log_rejected">לא קיבלנו את הלוג מהעורך: %1$s</string>
+<string name="log_bridge_trigger_charger_noted">נרשם טריגר מטען: %1$s</string>
+<string name="log_bridge_trigger_time_noted">נרשם טריגר זמן: %1$s</string>
+<string name="log_bridge_trigger_sms_noted">נרשם טריגר SMS: %1$s</string>
+<string name="log_action_notification_shown">התראה הוצגה: %1$s</string>
+<string name="log_action_notification_blocked">המערכת חסמה את ההתראה.</string>
+<string name="log_action_play_sound_requested">ביקשו להשמיע צליל.</string>
+<string name="log_action_play_sound_failed">לא הצלחנו להשמיע צליל.</string>
+<string name="log_action_brightness_set">בהירות המסך הוגדרה ל־%1$d</string>
+<string name="log_action_brightness_write_settings_missing">כדי לשנות בהירות צריך הרשאה מהמערכת — דילגנו.</string>
+<string name="log_action_brightness_failed">שינוי הבהירות נכשל.</string>
+<string name="log_action_http_get_failed">בקשת הרשת (GET) נכשלה.</string>
+<string name="log_logicgate_show_notification_ok">Blockly: ביקשו להציג התראה.</string>
+<string name="log_logicgate_vibrate_ok">Blockly: רטט %1$d ms</string>
+<string name="log_logicgate_vibrate_failed">Blockly: הרטט נכשל.</string>
+<string name="log_logicgate_show_toast_ok">Blockly: ביקשו להציג טוסט.</string>
+<string name="log_logicgate_flashlight_no_hardware">Blockly: אין פנס במצלמה — דילגנו.</string>
+<string name="log_logicgate_flashlight_on">Blockly: הפנס דולק.</string>
+<string name="log_logicgate_flashlight_off">Blockly: הפנס כבוי.</string>
+<string name="log_logicgate_flashlight_failed">Blockly: הפנס נכשל.</string>
+<string name="log_logicgate_media_volume_ok">Blockly: עוצמת המדיה הוגדרה ל־%1$d%%.</string>
+<string name="log_logicgate_media_volume_failed">Blockly: שינוי עוצמת המדיה נכשל.</string>
+</resources>

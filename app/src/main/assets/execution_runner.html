@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>LogicGate runner</title>
+  <script>
+    function __b64ToUtf8(b64) {
+      var binary = atob(b64);
+      var bytes = new Uint8Array(binary.length);
+      for (var i = 0; i < binary.length; i++) bytes[i] = binary.charCodeAt(i);
+      return new TextDecoder('utf-8').decode(bytes);
+    }
+    /**
+     * TIME_TICK: each process runs in its own IIFE (no shared globals between processes).
+     * Only onTimeTick() is invoked — never hat triggers (onTriggerSms, onTriggerTime, …).
+     */
+    function __logicGateExecBatch(jsonArr) {
+      try {
+        var arr = JSON.parse(jsonArr);
+        for (var i = 0; i < arr.length; i++) {
+          try {
+            var code = __b64ToUtf8(arr[i].b64);
+            (function () {
+              eval(code);
+              if (typeof onTimeTick === 'function') {
+                onTimeTick();
+              }
+            })();
+          } catch (inner) {
+            console.error('LogicGate process', arr[i].id, inner);
+          }
+        }
+        return JSON.stringify({ ok: true });
+      } catch (e) {
+        return JSON.stringify({ ok: false, error: String(e) });
+      }
+    }
+    /** SMS / power / Wi‑Fi / other named triggers: sandboxed IIFE, then one handler by name. */
+    function __logicGateRunNamedTrigger(b64, fnName) {
+      try {
+        if (!/^[a-zA-Z_$][a-zA-Z0-9_$]*$/.test(fnName)) {
+          return JSON.stringify({ ok: false, error: 'invalid fn name' });
+        }
+        var code = __b64ToUtf8(b64);
+        (function () {
+          eval(code);
+          var callee = eval('typeof ' + fnName + ' === "function" ? ' + fnName + ' : null');
+          if (typeof callee === 'function') {
+            callee();
+          }
+        })();
+        return JSON.stringify({ ok: true });
+      } catch (inner) {
+        return JSON.stringify({ ok: false, error: String(inner) });
+      }
+    }
+  </script>
+</head>
+<body></body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1"/>
+  <title>LogicGate</title>
+  <!-- Toolbox categories are built in app.js after Blockly loads (lang from messages/en.js or he.js). -->
+  <style>
+    html, body { height: 100%; margin: 0; }
+    body {
+      display: flex;
+      flex-direction: column;
+      font-family: system-ui, -apple-system, Roboto, sans-serif;
+      background: #f8f9fa;
+      color: #202124;
+    }
+    #toolbar {
+      flex: 0 0 auto;
+      padding: 10px 12px;
+      background: #fff;
+      border-bottom: 1px solid #dadce0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+    #blocklyArea {
+      flex: 1 1 auto;
+      min-height: 0;
+      box-sizing: border-box;
+    }
+    #blocklyDiv { height: 100%; width: 100%; box-sizing: border-box; }
+    button {
+      padding: 8px 12px;
+      border: 1px solid #dadce0;
+      border-radius: 8px;
+      background: #fff;
+      color: #202124;
+      font-size: 14px;
+    }
+    button:active { background: #f1f3f4; }
+  </style>
+  <script>
+    (function () {
+      var params = new URLSearchParams(location.search);
+      var lang = params.get('lang') || 'en';
+      if (lang !== 'en' && lang !== 'he') lang = 'en';
+      document.documentElement.lang = lang;
+      document.documentElement.dir = lang === 'he' ? 'rtl' : 'ltr';
+
+      function loadScript(src, next) {
+        var s = document.createElement('script');
+        s.src = src;
+        s.onload = next;
+        s.onerror = function () {
+          document.body.innerHTML = '<p style="padding:12px">Could not load: ' + src + '</p>';
+        };
+        document.head.appendChild(s);
+      }
+
+      loadScript('messages/' + lang + '.js', function () {
+        loadScript('lib/blockly_compressed.js', function () {
+          loadScript('lib/blocks_compressed.js', function () {
+            loadScript('lib/msg/' + lang + '.js', function () {
+              loadScript('lib/javascript_compressed.js', function () {
+                loadScript('custom_blocks.js', function () {
+                  loadScript('app.js');
+                });
+              });
+            });
+          });
+        });
+      });
+    })();
+  </script>
+</head>
+<body>
+  <div id="toolbar"></div>
+  <div id="blocklyArea">
+    <div id="blocklyDiv"></div>
+  </div>
+</body>
+</html>
